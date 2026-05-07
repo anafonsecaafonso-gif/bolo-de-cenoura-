@@ -1,0 +1,91 @@
+/* Fonte e Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff8f0; /* Fundo neutro */
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-family: 'Pacifico', cursive;
+    color: #ff7f50; /* Laranja do bolo */
+    font-size: 2.5rem;
+}
+
+/* Imagem */
+.imagem-bolo img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 30px;
+    border-radius: 10px;
+}
+
+/* Seções */
+section {
+    margin-bottom: 30px;
+}
+
+/* Subtítulos */
+h2 {
+    color: #d2691e; /* Marrom da cobertura */
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+/* Listas */
+ul, ol {
+    padding-left: 20px;
+}
+
+ul li, ol li {
+    margin-bottom: 10px;
+}
+
+/* Botão */
+button {
+    background-color: #ff7f50; /* Laranja */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #e06b3a;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Responsividade Básica */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
